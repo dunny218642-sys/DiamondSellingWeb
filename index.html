@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="Css/StyleSheet.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="Top">
+            <div>
+                <h2>Shop Name</h2>
+                <img src="Img/Logo.png" alt="Shop Logo">
+            </div>
+           
+            <nav class="menu-bar">
+                <a href="#">Home</a>
+                <a href="#">Item</a>
+                <a href="#">Payment</a>
+                <a href="#">Feedback</a>
+            </nav>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search here...">
+                <button>Search</button>
+
+                <select>
+                    <option value="english">English</option>
+                    <option value="myanmar">Myanmar</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+
+            <div class="Greeting">
+                <div class="poster-slider">
+                    <img class="poster-slide active" src="Img/Greeting_Poster.jpg" alt="Greeting Poster">
+                    <img class="poster-slide" src="Img/Pubg_Poster.jpg" alt="PUBG Poster">
+                    <img class="poster-slide" src="Img/Roblox_Poster.jpg" alt="Roblox Poster">
+                    <img class="poster-slide" src="Img/FreeFire_Poster.jpg" alt="Free Fire Poster">
+                    <img class="poster-slide" src="Img/Cod_Poster.jpg" alt="Cod Poster">
+                    <img class="poster-slide" src="Img/Hok_Poster.jpg" alt="Hok Poster">
+                </div>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Distinctio sit voluptatibus eligendi delectus? At, officiis
+                    porro? Nostrum inventore non, deserunt consequatur dignissimos
+                    quasi libero, consequuntur dicta laudantium enim vel voluptas!
+                    <br>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Distinctio sit voluptatibus eligendi delectus? At, officiis
+                    porro? Nostrum inventore non, deserunt consequatur dignissimos
+                    quasi libero, consequuntur dicta laudantium enim vel voluptas!
+                    <br>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Distinctio sit voluptatibus eligendi delectus? At, officiis
+                    porro? Nostrum inventore non, deserunt consequatur dignissimos
+                    quasi libero, consequuntur dicta laudantium enim vel voluptas!
+                </p>
+            </div>
+
+            <div class="Show_Item">
+                <h3>Available Games</h3>
+
+                <div class="Ml">
+                    <img src="Img/ML_Logo.webp" alt="Mlbb">
+                    <p>Mobile Legend</p>
+                </div>
+               
+                <div class="Pubg">
+                    <img src="Img/Pubg_Logo.jpg" alt="Pubg">
+                    <p>Pubg Mobile</p>
+                </div>
+                
+                <div class="Roblox">
+                    <img src="Img/Roblox_Logo.png" alt="Roblox">
+                    <p>Roblox</p>
+                </div>
+              
+                <div class="FreeFire">
+                    <img src="Img/FreeFire_Logo.jpg" alt="Freefire">
+                    <p>Free Fire</p>
+                </div>
+                
+                <div class="COD">
+                    <img src="Img/Cod_Logo.png" alt="Cod">
+                    <p>COD</p>
+                </div>
+                
+                <div class="HOK">
+                    <img src="Img/Hok_Logo.jpg" alt="Hok">
+                    <p>HOK</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h5>Contact Us</h5>
+
+        <p>
+            <i class="bi bi-facebook"></i>
+            ShopName
+        </p>
+
+        <p>
+            <i class="bi bi-telegram"></i>
+            Telegram - @paing
+        </p>
+
+        <p>
+            <i class="bi bi-telephone-fill"></i>
+            +95 9 123 456 789
+        </p>
+        
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Select all images inside our slider container
+            var slides = document.querySelectorAll(".poster-slide");
+            var currentSlideIndex = 0;
+
+            // Safety check to ensure images exist before starting the timer engine
+            if (slides.length > 0) {
+                setInterval(function() {
+                    // 1. Remove the active visible class from the current slide
+                    slides[currentSlideIndex].classList.remove("active");
+
+                    // 2. Safely jump to the next index, wrapping back to 0 at the end
+                    currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+
+                    // 3. Add the active class to display the new slide
+                    slides[currentSlideIndex].classList.add("active");
+                }, 5000); // 5000 milliseconds = 5 seconds
+            }
+        });
+    </script>
+
+</body>
+</html>
